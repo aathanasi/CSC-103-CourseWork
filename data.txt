@@ -1,0 +1,15 @@
+G GameA 2.50 1 13 Amesbury
+G GameB 3.50 0 10 Beckett
+G GameC 2.25 1 8 Chatham
+G GameD 4.50 0 16 Deerfield
+G GameE 1.25 1 5 Deerfield
+M MovieA 100 7.25 G B 1 Essex
+M MovieB 110 7.25 PG B 0 Franklin
+M MovieC 120 7.25 PH13 D 1 Georgetown
+M MovieD 90 7.25 R D 0 Harwich
+M MovieE 110 7.25 G B 1 Kingston
+M MovieF 75 7.25 PG B 0 Lowell
+M MovieG 135 7.25 PG13 D 1 Manchester
+M MovieH 85 7.25 R D 0 Orleans
+M MovieI 105 7.25 PG13 B 1 Plymouth
+M MovieJ 120 7.25 PG B 0 Rehoboth
